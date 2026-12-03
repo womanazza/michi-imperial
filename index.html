@@ -1,1 +1,427 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Michi Imperial | Alimento Natural Congelado</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        /* VARIABLES DE COLOR - MODO OSCURO PREMIUM */
+        :root {
+            --negro-fondo: #0a0a0a;
+            --verde-muy-oscuro: #051408;
+            --dorado: #d4af37;
+            --dorado-claro: #fceea7;
+            --texto-blanco: #f4f4f4;
+            --texto-gris: #b3b3b3;
+        }
 
+        /* ESTILOS GENERALES */
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--negro-fondo);
+            color: var(--texto-blanco);
+            line-height: 1.6;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+            color: var(--dorado);
+            margin-top: 0;
+        }
+
+        p { color: var(--texto-gris); }
+        strong { color: var(--texto-blanco); }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* HEADER */
+        header {
+            background-color: var(--verde-muy-oscuro);
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 2px solid var(--dorado);
+        }
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo-text {
+            color: var(--dorado);
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            margin: 0;
+        }
+        nav a {
+            color: var(--texto-blanco);
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 0.9rem;
+            transition: color 0.3s;
+        }
+        nav a:hover { color: var(--dorado); }
+
+        /* HERO (PORTADA) */
+        .hero {
+            background: linear-gradient(180deg, var(--verde-muy-oscuro) 0%, var(--negro-fondo) 100%);
+            text-align: center;
+            padding: 80px 20px;
+            border-bottom: 1px solid #222;
+        }
+        .hero img {
+            max-width: 250px;
+            border-radius: 50%;
+            border: 4px solid var(--dorado);
+            margin-bottom: 20px;
+            background-color: #fff;
+        }
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin: 0 auto 30px auto;
+            font-weight: 300;
+        }
+        .btn-dorado {
+            background-color: var(--dorado);
+            color: var(--negro-fondo);
+            padding: 15px 30px;
+            text-decoration: none;
+            font-weight: 600;
+            border-radius: 30px;
+            font-size: 1.1rem;
+            transition: transform 0.3s, background-color 0.3s;
+            display: inline-block;
+        }
+        .btn-dorado:hover {
+            background-color: var(--dorado-claro);
+            transform: scale(1.05);
+        }
+
+        /* SECCIONES GENERALES */
+        section { padding: 70px 0; }
+        .fondo-oscuro-2 { background-color: #111111; }
+        
+        /* HISTORIA */
+        .historia-text {
+            font-size: 1.1rem;
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto;
+            color: var(--texto-blanco);
+        }
+
+        /* MISIÓN, VISIÓN, VALORES */
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+        .card {
+            background: #161616;
+            padding: 30px;
+            border-radius: 10px;
+            border-top: 4px solid var(--dorado);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+            text-align: center;
+        }
+
+        /* PRODUCTOS */
+        .producto-card {
+            background: #161616;
+            border: 1px solid #333;
+            border-radius: 10px;
+            padding: 25px;
+            text-align: center;
+        }
+        .producto-card h3 {
+            border-bottom: 1px solid #333;
+            padding-bottom: 10px;
+            margin-bottom: 15px;
+        }
+        .icono { font-size: 3rem; margin-bottom: 15px; }
+
+        /* COMENTARIOS / TESTIMONIOS */
+        .testimonio-card {
+            background: #161616;
+            padding: 30px;
+            border-radius: 10px;
+            border-left: 4px solid var(--dorado);
+            text-align: left;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .testimonio-texto {
+            font-style: italic;
+            color: var(--texto-blanco);
+            margin-bottom: 20px;
+        }
+        .testimonio-autor {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        .testimonio-autor img {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid var(--dorado);
+        }
+        .testimonio-autor div p {
+            margin: 0;
+            line-height: 1.2;
+        }
+        .autor-nombre { color: var(--dorado); font-weight: 600; font-size: 0.9rem;}
+        .autor-mascota { font-size: 0.8rem; color: var(--texto-gris); }
+
+        /* SECCIÓN PROYECTO / HOJA DE RUTA */
+        .proyecto-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            margin-top: 30px;
+        }
+        .proyecto-texto { flex: 1; min-width: 300px; }
+        .proyecto-imagenes { flex: 1; min-width: 300px; display: flex; flex-direction: column; gap: 15px; }
+        
+        .img-muestra {
+            width: 100%;
+            height: 200px;
+            background-color: #222;
+            border: 2px dashed #444;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #666;
+            text-align: center;
+            padding: 10px;
+        }
+
+        .hoja-ruta {
+            list-style: none;
+            padding: 0;
+            margin-top: 20px;
+        }
+        .hoja-ruta li {
+            position: relative;
+            padding-left: 30px;
+            margin-bottom: 15px;
+            color: var(--texto-blanco);
+        }
+        .hoja-ruta li::before {
+            content: '👑';
+            position: absolute;
+            left: 0;
+            top: 0;
+        }
+
+        /* FOOTER */
+        footer {
+            background-color: var(--verde-muy-oscuro);
+            text-align: center;
+            padding: 40px 20px;
+            border-top: 2px solid var(--dorado);
+        }
+        footer p { margin: 5px 0; }
+        .footer-destacado { color: var(--dorado); font-weight: 600; font-size: 1.2rem;}
+
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.2rem; }
+            nav { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="container header-content">
+            <h1 class="logo-text">Michi Imperial 👑</h1>
+            <nav>
+                <a href="#historia">Historia</a>
+                <a href="#mision">Nosotros</a>
+                <a href="#productos">Productos</a>
+                <a href="#comentarios">Opiniones</a>
+                <a href="#proyecto">Proyecto</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO (PORTADA) -->
+    <div class="hero">
+        <div class="container">
+            <!-- ¡ACÁ VA EL LINK DIRECTO DE TU IMAGEN! -->
+            <img src="https://i.postimg.cc/gjtRp250/Gatos-imperiales-sobre-emblema-verde.webp" alt="Logo Michi Imperial">
+            
+            <h1>Michi Imperial</h1>
+            <p>Nutrición real, salud imperial. Alimento natural congelado para mascotas, elaborado con amor en Rivadavia, San Juan.</p>
+            <a href="https://wa.me/5492646276106?text=Hola!%20Quiero%20hacer%20un%20pedido%20de%20Michi%20Imperial" class="btn-dorado" target="_blank">Hacé tu pedido por WhatsApp</a>
+        </div>
+    </div>
+
+    <!-- HISTORIA -->
+    <section id="historia">
+        <div class="container">
+            <h2 style="text-align: center; font-size: 2.5rem;">Nuestra Historia</h2>
+            <p class="historia-text">
+                Michi Imperial nació en Rivadavia, San Juan, del amor incondicional por nuestros dos gatos: uno gordito de ojos verdes y otro flaquito de ojos amarillos, nuestros verdaderos reyes. 
+                <br><br>
+                Notamos que la alimentación tradicional no les daba la vitalidad que merecían, así que decidimos crear una alternativa real: comida natural, balanceada y congelada. Empezamos en nuestra cocina, con recetas formuladas junto a profesionales, y hoy tenemos un objetivo claro: que cada mascota en San Juan coma como un emperador, con ingredientes frescos, sin conservantes artificiales y con la comodidad de recibirlo en casa.
+            </p>
+        </div>
+    </section>
+
+    <!-- MISIÓN, VISIÓN, VALORES -->
+    <section id="mision" class="fondo-oscuro-2">
+        <div class="container">
+            <h2 style="text-align: center; font-size: 2.5rem;">Nuestra Filosofía</h2>
+            <div class="grid-3">
+                <div class="card">
+                    <h3>Misión</h3>
+                    <p>Mejorar la calidad de vida de las mascotas de San Juan a través de una alimentación natural, completa y balanceada, elaborada con ingredientes de calidad y entregada con la cadena de frío perfecta.</p>
+                </div>
+                <div class="card">
+                    <h3>Visión</h3>
+                    <p>Ser el emprendimiento de referencia en alimentación natural para mascotas en la provincia de San Juan, destacándonos por la transparencia, la calidad de nuestros productos y un servicio cercano.</p>
+                </div>
+                <div class="card">
+                    <h3>Valores</h3>
+                    <p><strong>Transparencia:</strong> Sabemos lo que comen.<br>
+                       <strong>Calidad:</strong> Materias primas frescas.<br>
+                       <strong>Amor:</strong> Pasión por los animales.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRODUCTOS -->
+    <section id="productos">
+        <div class="container">
+            <h2 style="text-align: center; font-size: 2.5rem;">Nuestros Productos</h2>
+            <p style="text-align: center; margin-bottom: 40px;">Viandas congeladas con proteínas de alta calidad, vegetales y suplementos naturales. Sin conservantes ni aditivos artificiales.</p>
+            
+            <div class="grid-3">
+                <div class="producto-card">
+                    <div class="icono">🍗</div>
+                    <h3>Pollo & Calabaza</h3>
+                    <p>Ideal para digestiones sensibles y paladares exigentes. Rica en proteínas y fibra natural.</p>
+                </div>
+                <div class="producto-card">
+                    <div class="icono">🥩</div>
+                    <h3>Carne & Verduras</h3>
+                    <p>La combinación clásica. Aporta energía y mantiene la masa muscular en su punto justo.</p>
+                </div>
+                <div class="producto-card">
+                    <div class="icono">👑</div>
+                    <h3>Plan Imperial</h3>
+                    <p>Suscripción mensual con delivery incluido. Recibí las porciones calculadas para tu mascota cada semana.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN DE COMENTARIOS / TESTIMONIOS -->
+    <section id="comentarios" class="fondo-oscuro-2">
+        <div class="container">
+            <h2 style="text-align: center; font-size: 2.5rem;">Opiniones de la Comunidad</h2>
+            <p style="text-align: center; margin-bottom: 40px;">Lo que dicen los dueños que ya confían en la nutrición imperial.</p>
+            
+            <div class="grid-3">
+                <!-- Testimonio 1 -->
+                <div class="testimonio-card">
+                    <p class="testimonio-texto">"Desde que Zeus come Michi Imperial, su pelaje está más brillante y tiene mucha más energía. Se nota que es comida real."</p>
+                    <div class="testimonio-autor">
+                        <!-- Reemplazar el link por la foto del cliente o de la mascota -->
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3ICjD4qdw0EyRB2OAqZ9r3wsna3De-dvWEzSsOJcXCdHJgIuojowMpOA_&s=10" alt="Cliente">
+                        <div>
+                            <p class="autor-nombre">María Laura</p>
+                            <p class="autor-mascota">Mamá de Zeus (Gato)</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonio 2 -->
+                <div class="testimonio-card">
+                    <p class="testimonio-texto">"Mi gata tenía problemas digestivos y con estas viandas mejoró muchísimo. El delivery es súper puntual y la cadena de frío impecable."</p>
+                    <div class="testimonio-autor">
+                        <img src="https://img.magnific.com/foto-gratis/hombre-tiro-medio-lindo-gato_23-2149879714.jpg?semt=ais_hybrid&w=740&q=80" alt="Cliente">
+                        <div>
+                            <p class="autor-nombre">Carlos Javier</p>
+                            <p class="autor-mascota">Papá de Luna (Gata)</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonio 3 -->
+                <div class="testimonio-card">
+                    <p class="testimonio-texto">"Me encanta saber exactamente qué ingredientes lleva la comida de mi Niño. El plan mensual me soluciona la vida."</p>
+                    <div class="testimonio-autor">
+                        <img src="https://plus.unsplash.com/premium_photo-1707093169504-206eeb29e157?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Cliente">
+                        <div>
+                            <p class="autor-nombre">Valeria</p>
+                            <p class="autor-mascota">Mamá de Toby (Gato)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRESENTACIÓN DEL PROYECTO Y HOJA DE RUTA -->
+    <section id="proyecto">
+        <div class="container">
+            <h2 style="text-align: center; font-size: 2.5rem; margin-bottom: 40px;">Proyección del Proyecto</h2>
+            
+            <div class="proyecto-grid">
+                <!-- Texto y Hoja de Ruta -->
+                <div class="proyecto-texto">
+                    <h3>Nuestra Hoja de Ruta</h3>
+                    <p>Nuestro objetivo es consolidar Michi Imperial como la marca de referencia en alimentación natural en Rivadavia, garantizando la cadena de frío y el abastecimiento local.</p>
+                    
+                    <ul class="hoja-ruta">
+                        <li><strong>Etapa 1 (Meses 1-5):</strong> Captación inicial de 20 clientes fijos vía redes sociales y recomendación. Validación de recetas.</li>
+                        <li><strong>Etapa 2 (Meses 5-10):</strong> Alcanzar 50 suscriptores y activar 2 puntos de consignación (veterinarias/pet shops).</li>
+                        <li><strong>Etapa 3 (Meses 10-15):</strong> Escalar a 100 clientes, sumar 4 puntos de venta y lograr una producción estable de 300 kg/mes.</li>
+                        <li><strong>Futuro:</strong> Incorporación de línea BARF (cruda) y distribución a departamentos aledaños de San Juan.</li>
+                    </ul>
+                </div>
+
+                                <!-- Imágenes de muestra -->
+                <div class="proyecto-imagenes">
+                    <img src="https://i.postimg.cc/0QfDtf0C/7777777.png" alt="Local / Cocina equipada" style="width: 100%; max-height: 200px; object-fit: cover; border-radius: 8px; border: 2px solid #333;">
+                    
+                    <img src="https://i.postimg.cc/K86P44YG/michi-imperial-packaging-mejorada.png" alt="Producto envasado" style="width: 100%; max-height: 200px; object-fit: cover; border-radius: 8px; border: 2px solid #333;">
+                </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <p class="footer-destacado">Michi Imperial - Nutrición Natural para Mascotas</p>
+            <p>Rivadavia, San Juan, Argentina</p>
+            <p>📱 WhatsApp: +54 9 264 627-6106 | 📸 Instagram: @michiimperial</p>
+            <p style="font-size: 0.8rem; margin-top: 20px; opacity: 0.5;">&copy; 2026 Michi Imperial. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
