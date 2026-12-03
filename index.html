@@ -188,7 +188,49 @@
         }
         .autor-nombre { color: var(--dorado); font-weight: 600; font-size: 0.9rem;}
         .autor-mascota { font-size: 0.8rem; color: var(--texto-gris); }
-
+        /* ESTILOS PARA LAS RECETAS (ACORDEÓN) */
+        .acordeon {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: #161616;
+            border-radius: 10px;
+            border: 1px solid #333;
+            overflow: hidden;
+        }
+        .receta-item {
+            border-bottom: 1px solid #333;
+        }
+        .receta-item:last-child {
+            border-bottom: none;
+        }
+        .receta-titulo {
+            padding: 20px;
+            font-weight: 600;
+            color: var(--dorado);
+            cursor: pointer;
+            background-color: #1a1a1a;
+            transition: background 0.3s;
+            list-style-type: none; /* Ocultar la flecha por defecto */
+        }
+        .receta-titulo::-webkit-details-marker {
+            display: none;
+        }
+        .receta-titulo:hover {
+            background-color: #222;
+        }
+        .receta-titulo::before {
+            content: '👑 ';
+            margin-right: 10px;
+        }
+        .receta-contenido {
+            padding: 20px;
+            background-color: #111;
+            border-top: 1px solid #333;
+            font-size: 0.95rem;
+        }
+        .receta-contenido p {
+            margin-bottom: 10px;
+        }
         /* SECCIÓN PROYECTO / HOJA DE RUTA */
         .proyecto-grid {
             display: flex;
@@ -382,7 +424,125 @@
             </div>
         </div>
     </section>
+    <!-- SECCIÓN TÉCNICA: NUTRICIÓN Y RECETAS -->
+    <section id="nutricion" class="fondo-oscuro-2">
+        <div class="container">
+            <h2 style="text-align: center; font-size: 2.5rem;">Ciencia y Nutrición</h2>
+            <p style="text-align: center; max-width: 800px; margin: 0 auto 40px auto;">
+                En Michi Imperial creemos que una alimentación natural debe ser formulada con bases técnicas. Una dieta equilibrada para un gato promedio no es solo carne; requiere un balance exacto de proteínas, grasas, vitaminas y minerales para prevenir enfermedades renales y urinarias.
+            </p>
 
+            <!-- EXPLICACIÓN DE NUTRIENTES -->
+            <div class="grid-3" style="margin-bottom: 50px;">
+                <div class="card">
+                    <h3>Proteínas (Alta Calidad)</h3>
+                    <p>Es el nutriente principal. Los gatos son carnívoros estrictos. Las proteínas de origen animal aportan los aminoácidos esenciales (como la taurina) necesarios para la salud del corazón y la vista.</p>
+                </div>
+                <div class="card">
+                    <h3>Grasas y Ácidos Grasos</h3>
+                    <p>Aportan energía concentrada y son vitales para un pelaje brillante y una piel sana. El Omega 3 y 6 (presentes en pescados o aceites) tienen un potente efecto antiinflamatorio.</p>
+                </div>
+                <div class="card">
+                    <h3>Vitaminas y Minerales</h3>
+                    <p>El calcio y el fósforo deben estar en proporciones exactas para la salud ósea. La fibra de los vegetales ayuda al tránsito digestivo y previene la formación de bolas de pelo.</p>
+                </div>
+            </div>
+
+            <!-- PIRÁMIDE NUTRICIONAL VISUAL (Hecha con CSS) -->
+            <h3 style="text-align: center; margin-bottom: 20px;">Pirámide Nutricional Felina</h3>
+            <div style="display: flex; flex-direction: column; align-items: center; margin-bottom: 50px; gap: 5px; font-weight: 600; text-align: center; color: var(--negro-fondo);">
+                <div style="width: 30%; background-color: #d4af37; padding: 10px; border-radius: 4px 4px 0 0; font-size: 0.85rem;">Suplementos y Vitaminas</div>
+                <div style="width: 50%; background-color: #e5c35b; padding: 10px; font-size: 0.85rem;">Vísceras (Hígado, corazón)</div>
+                <div style="width: 70%; background-color: #b5952f; padding: 10px; font-size: 0.85rem;">Vegetales y Fibra</div>
+                <div style="width: 90%; background-color: #145224; color: white; padding: 12px; border-radius: 0 0 4px 4px; font-size: 0.9rem;">Proteína Animal (Carne, Pollo, Pescado)</div>
+            </div>
+
+            <!-- RECETAS (Acordeón) -->
+            <h3 style="text-align: center; margin-bottom: 30px;">Nuestras Recetas Base</h3>
+            
+            <div style="background-color: #1a1a1a; padding: 15px; border-left: 4px solid var(--dorado); border-radius: 4px; margin-bottom: 30px; max-width: 800px; margin-left: auto; margin-right: auto;">
+                <p style="margin: 0; font-size: 0.9rem; color: var(--texto-blanco);">
+                    <strong>⚠️ Nota técnica:</strong> Todas las recetas son formuladas con bases nutricionales, pero <strong>deben ser validadas y ajustadas por un Médico Veterinario</strong> con especialidad en nutrición felina antes de su comercialización, garantizando la relación Calcio/Fósforo exacta según los cortes de carne utilizados.
+                </p>
+            </div>
+
+            <div class="acordeon">
+                
+                <!-- RECETA 1 -->
+                <details class="receta-item">
+                    <summary class="receta-titulo">Receta 1: Pollo + Corazón + Calabaza (Base Semanal)</summary>
+                    <div class="receta-contenido">
+                        <p><strong>Rendimiento:</strong> Para 1 gato, 1 semana = 21 raciones de 50g = 1.050g de mezcla final.</p>
+                        <p><strong>Ingredientes:</strong></p>
+                        <ul style="margin-bottom: 15px; padding-left: 20px; color: var(--texto-gris);">
+                            <li>Muslo de pollo deshuesado sin piel (crudo): 600 g (Cocinar, escurrir, reservar caldo)</li>
+                            <li>Corazón de pollo: 150 g (Cocinar)</li>
+                            <li>Calabaza cocida: 100 g (Hecha puré)</li>
+                            <li>Caldo de cocción: ~150 ml (Para llegar al 15% de humedad)</li>
+                            <li>Cáscara de huevo molida: ~3.5 g (Añadir frío)</li>
+                            <li>Taurina en polvo: ~3.5 g (Añadir frío)</li>
+                        </ul>
+                        <p><strong>Preparación:</strong> Cocinar pollo y corazón, enfriar completamente. Picar hasta textura de paté. Mezclar con calabaza y caldo. Cuando esté frío, añadir cáscara de huevo y taurina y mezclar muy bien. Envasar al vacío en bolsas planas de 50 g. Congelar.</p>
+                        <p><strong>Nota del Formulador:</strong> Con 750g de carne+corazón cocidos se aportan ~1.500-1.800 mg de fósforo. Para una relación Ca:P de ~1.2:1 se necesitan ~1.800-2.100 mg de calcio extra. Se sugiere 3.5g de cáscara (400 mg Ca/g) como punto de partida conservador, a ajustar por el veterinario. La taurina (3.5g en 21 raciones = ~166 mg/ración) asegura la dosis alta recomendada tras la cocción y congelado.</p>
+                    </div>
+                </details>
+
+                <!-- RECETA 2 -->
+                <details class="receta-item">
+                    <summary class="receta-titulo">Receta 2: Ternera Magra + Corazón + Zanahoria</summary>
+                    <div class="receta-contenido">
+                        <p><strong>Ingredientes:</strong></p>
+                        <ul style="margin-bottom: 15px; padding-left: 20px; color: var(--texto-gris);">
+                            <li>Corte magro de ternera económico (paleta, falda sin grasa): 550 g</li>
+                            <li>Corazón de pollo: 200 g</li>
+                            <li>Zanahoria cocida: 100 g</li>
+                            <li>Caldo de cocción: ~150 ml</li>
+                            <li>Cáscara de huevo molida: ~3.5 g (Ajustar con vet)</li>
+                            <li>Taurina: ~3.5 g</li>
+                        </ul>
+                        <p><strong>Preparación:</strong> Misma técnica que la Receta 1 (cocción, picado, mezcla en frío y envasado al vacío).</p>
+                        <p><strong>Nota del Formulador:</strong> La ternera magra tiene un perfil de fósforo similar al pollo, pero el veterinario debe confirmar con la tabla exacta del corte utilizado.</p>
+                    </div>
+                </details>
+
+                <!-- RECETA 3 -->
+                <details class="receta-item">
+                    <summary class="receta-titulo">Receta 3: Pollo + Atún + Camote (Más Palatable)</summary>
+                    <div class="receta-contenido">
+                        <p><strong>Ingredientes:</strong></p>
+                        <ul style="margin-bottom: 15px; padding-left: 20px; color: var(--texto-gris);">
+                            <li>Muslo de pollo deshuesado: 500 g</li>
+                            <li>Atún al agua escurrido: 100 g</li>
+                            <li>Corazón de pollo: 150 g</li>
+                            <li>Camote cocido: 100 g</li>
+                            <li>Caldo: ~150 ml</li>
+                            <li>Cáscara de huevo: ~4.5 g (El atún aporta más fósforo, necesita más calcio)</li>
+                            <li>Taurina: ~3.5 g</li>
+                        </ul>
+                        <p><strong>Preparación:</strong> Misma técnica que la Receta 1 (cocción, picado, mezcla en frío y envasado al vacío).</p>
+                        <p><strong>Nota del Formulador:</strong> El atún eleva el fósforo. Por eso esta receta lleva menos atún, más pollo y un ajuste al alza de la cáscara de huevo para mantener la relación Ca:P.</p>
+                    </div>
+                </details>
+
+            </div>
+
+            <!-- CALENDARIO SEMANAL -->
+            <div style="max-width: 800px; margin: 30px auto 0 auto; background-color: #161616; padding: 20px; border-radius: 10px; border: 1px solid #333;">
+                <h4 style="color: var(--dorado); margin-top: 0; text-align: center;">Distribución Semanal Sugerida</h4>
+                <p style="text-align: center; font-size: 0.95rem; margin-bottom: 10px;">Para asegurar la variedad de nutrientes y palatabilidad:</p>
+                <ul style="color: var(--texto-gris); font-size: 0.95rem; list-style-type: none; padding: 0; text-align: center;">
+                    <li><strong style="color: var(--texto-blanco);">Lunes, Miércoles y Viernes:</strong> Receta 1</li>
+                    <li><strong style="color: var(--texto-blanco);">Martes y Jueves:</strong> Receta 2</li>
+                    <li><strong style="color: var(--texto-blanco);">Sábado y Domingo:</strong> Receta 3</li>
+                </ul>
+                <p style="text-align: center; font-size: 0.85rem; font-style: italic; margin-top: 15px; color: #888;">
+                    *Esta rotación permite que el gato consuma ~9 raciones de la receta 1, ~6 de la 2 y ~6 de la 3, evitando déficits puntuales de un solo nutriente.
+                </p>
+            </div>
+
+            </div>
+        </div>
+    </section>
     <!-- PRESENTACIÓN DEL PROYECTO Y HOJA DE RUTA -->
     <section id="proyecto">
         <div class="container">
