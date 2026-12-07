@@ -70,19 +70,17 @@
         nav a:hover { color: var(--dorado); }
 
         /* HERO (PORTADA) */
-                .hero img {
-            max-width: 350px;
-            border-radius: 10px;
-            border: 4px solid var(--dorado);
-            margin-bottom: 20px;
-            /* Le saqué el background-color: #fff; */
+        .hero {
+            background: linear-gradient(180deg, var(--verde-muy-oscuro) 0%, var(--negro-fondo) 100%);
+            text-align: center;
+            padding: 60px 20px;
+            border-bottom: 1px solid #222;
         }
         .hero img {
-            max-width: 350px;
-            border-radius: 10px;
-            border: 4px solid var(--dorado);
+            max-width: 450px; /* Tamaño ideal para el logo principal */
+            width: 100%;
             margin-bottom: 20px;
-            background-color: #fff;
+            /* Quitamos bordes y fondos para que se integre perfecto */
         }
         .hero h1 {
             font-size: 3rem;
@@ -153,6 +151,14 @@
             margin-bottom: 15px;
         }
         .icono { font-size: 3rem; margin-bottom: 15px; }
+
+        /* LOGOS DE LÍNEAS (MICHI Y ALTEZA) */
+        .logo-linea {
+            max-width: 250px;
+            width: 100%;
+            margin-bottom: 10px;
+            display: inline-block;
+        }
 
         /* COMENTARIOS / TESTIMONIOS */
         .testimonio-card {
@@ -333,8 +339,8 @@
 
         @media (max-width: 768px) {
             .hero h1 { font-size: 2.2rem; }
+            .hero img { max-width: 300px; }
             nav { display: none; }
-            .hero img { max-width: 250px; }
         }
     </style>
 </head>
@@ -357,8 +363,8 @@
     <!-- HERO (PORTADA) -->
     <div class="hero">
         <div class="container">
-            <!-- ⚠️ PEGÁ ACÁ EL LINK DE TU LOGO GRANDE DE REINO ANIMAL -->
-            <img src=https://i.postimg.cc/Gp9dYKWc/Reino-Animal-Michi-Imperial-y-Alteza-Canina-webp.png alt="Logo Reino Animal">
+            <!-- Logo Principal -->
+            <img src="https://i.postimg.cc/D0FnHTN3/Reino-Animal.png" alt="Logo Reino Animal">
             
             <h1>Reino Animal</h1>
             <p>Nutrición real, salud imperial. Alimento natural congelado para perros y gatos, elaborado con amor en Rivadavia, San Juan.</p>
@@ -411,8 +417,7 @@
             
             <!-- LINEA GATOS -->
             <div style="text-align: center; margin-bottom: 30px;">
-                <!-- ⚠️ PEGÁ ACÁ EL LINK DE TU LOGO DE MICHI IMPERIAL -->
-                <img src=https://i.postimg.cc/d3cYbYL4/Reino-Animal-Michi-Imperial-y-Alteza-Canina-webp-(1).png alt="Logo Michi Imperial" style="max-width: 250px; border-radius: 10px; border: 2px solid var(--dorado);">
+                <img src="https://i.postimg.cc/8cDN9SYQ/Michi-Imperial.png" alt="Logo Michi Imperial" class="logo-linea">
                 <h3 style="color: var(--texto-blanco); margin-top: 15px; font-size: 1.8rem;">Michi Imperial</h3>
                 <p style="font-size: 1rem; color: var(--dorado);">Línea exclusiva para Gatos</p>
             </div>
@@ -437,8 +442,7 @@
 
             <!-- LINEA PERROS -->
             <div style="text-align: center; margin-bottom: 30px;">
-                <!-- ⚠️ PEGÁ ACÁ EL LINK DE TU LOGO DE ALTEZA CANINA -->
-                <img src=https://i.postimg.cc/zvYrsrVx/Reino-Animal-Michi-Imperial-y-Alteza-Canina-webp-(2).png alt="Logo Alteza Canina" style="max-width: 250px; border-radius: 10px; border: 2px solid var(--dorado);">
+                <img src="https://i.postimg.cc/tJypwjc0/Alteza-Canina.png" alt="Logo Alteza Canina" class="logo-linea">
                 <h3 style="color: var(--texto-blanco); margin-top: 15px; font-size: 1.8rem;">Alteza Canina</h3>
                 <p style="font-size: 1rem; color: var(--dorado);">Línea exclusiva para Perros</p>
             </div>
@@ -505,7 +509,7 @@
                 </div>
             </div>
 
-            <!-- FORMULARIO DE COMENTARIOS (VISUAL) -->
+            <!-- FORMULARIO DE COMENTARIOS -->
             <div class="caja-comentarios">
                 <h3>Dejanos tu opinión</h3>
                 <p style="text-align: center; font-size: 0.9rem; margin-bottom: 20px;">Contanos cómo le fue a tu mascota con nuestra comida.</p>
