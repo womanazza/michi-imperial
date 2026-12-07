@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Michi Imperial | Alimento Natural Congelado</title>
+    <title>Reino Animal | Nutrición Natural para Mascotas</title>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
     <style>
         /* VARIABLES DE COLOR - MODO OSCURO PREMIUM */
@@ -16,7 +16,6 @@
             --texto-gris: #b3b3b3;
         }
 
-        /* ESTILOS GENERALES */
         body {
             font-family: 'Poppins', sans-serif;
             margin: 0;
@@ -78,8 +77,8 @@
             border-bottom: 1px solid #222;
         }
         .hero img {
-            max-width: 250px;
-            border-radius: 50%;
+            max-width: 350px;
+            border-radius: 10px;
             border: 4px solid var(--dorado);
             margin-bottom: 20px;
             background-color: #fff;
@@ -188,6 +187,53 @@
         }
         .autor-nombre { color: var(--dorado); font-weight: 600; font-size: 0.9rem;}
         .autor-mascota { font-size: 0.8rem; color: var(--texto-gris); }
+
+        /* CAJA DE COMENTARIOS */
+        .caja-comentarios {
+            background: #161616;
+            padding: 30px;
+            border-radius: 10px;
+            border: 1px solid #333;
+            max-width: 600px;
+            margin: 40px auto 0 auto;
+        }
+        .caja-comentarios h3 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .caja-comentarios input, .caja-comentarios textarea {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 15px;
+            border-radius: 5px;
+            border: 1px solid #444;
+            background-color: #222;
+            color: white;
+            font-family: 'Poppins', sans-serif;
+            box-sizing: border-box;
+        }
+        .caja-comentarios input[type="file"] {
+            padding: 8px;
+            background-color: transparent;
+            border: none;
+            color: var(--texto-gris);
+        }
+        .caja-comentarios button {
+            width: 100%;
+            padding: 15px;
+            background-color: var(--dorado);
+            color: var(--negro-fondo);
+            border: none;
+            border-radius: 5px;
+            font-weight: bold;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+        .caja-comentarios button:hover {
+            background-color: var(--dorado-claro);
+        }
+
         /* ESTILOS PARA LAS RECETAS (ACORDEÓN) */
         .acordeon {
             max-width: 800px;
@@ -210,7 +256,7 @@
             cursor: pointer;
             background-color: #1a1a1a;
             transition: background 0.3s;
-            list-style-type: none; /* Ocultar la flecha por defecto */
+            list-style-type: none;
         }
         .receta-titulo::-webkit-details-marker {
             display: none;
@@ -231,6 +277,7 @@
         .receta-contenido p {
             margin-bottom: 10px;
         }
+
         /* SECCIÓN PROYECTO / HOJA DE RUTA */
         .proyecto-grid {
             display: flex;
@@ -286,6 +333,7 @@
         @media (max-width: 768px) {
             .hero h1 { font-size: 2.2rem; }
             nav { display: none; }
+            .hero img { max-width: 250px; }
         }
     </style>
 </head>
@@ -294,7 +342,7 @@
     <!-- HEADER -->
     <header>
         <div class="container header-content">
-            <h1 class="logo-text">Michi Imperial 👑</h1>
+            <h1 class="logo-text">Reino Animal 👑</h1>
             <nav>
                 <a href="#historia">Historia</a>
                 <a href="#mision">Nosotros</a>
@@ -308,12 +356,12 @@
     <!-- HERO (PORTADA) -->
     <div class="hero">
         <div class="container">
-            <!-- ¡ACÁ VA EL LINK DIRECTO DE TU IMAGEN! -->
-            <img src="https://i.postimg.cc/gjtRp250/Gatos-imperiales-sobre-emblema-verde.webp" alt="Logo Michi Imperial">
+            <!-- ⚠️ PEGÁ ACÁ EL LINK DE TU LOGO GRANDE DE REINO ANIMAL -->
+            <img src=https://i.postimg.cc/Gp9dYKWc/Reino-Animal-Michi-Imperial-y-Alteza-Canina-webp.png alt="Logo Reino Animal">
             
-            <h1>Michi Imperial</h1>
-            <p>Nutrición real, salud imperial. Alimento natural congelado para mascotas, elaborado con amor en Rivadavia, San Juan.</p>
-            <a href="https://wa.me/5492646276106?text=Hola!%20Quiero%20hacer%20un%20pedido%20de%20Michi%20Imperial" class="btn-dorado" target="_blank">Hacé tu pedido por WhatsApp</a>
+            <h1>Reino Animal</h1>
+            <p>Nutrición real, salud imperial. Alimento natural congelado para perros y gatos, elaborado con amor en Rivadavia, San Juan.</p>
+            <a href="https://wa.me/5492646276106?text=Hola!%20Quiero%20hacer%20un%20pedido%20de%20Reino%20Animal" class="btn-dorado" target="_blank">Hacé tu pedido por WhatsApp</a>
         </div>
     </div>
 
@@ -322,9 +370,11 @@
         <div class="container">
             <h2 style="text-align: center; font-size: 2.5rem;">Nuestra Historia</h2>
             <p class="historia-text">
-                Michi Imperial nació en Rivadavia, San Juan, del amor incondicional por mis dos gatos: el gordito de ojos verdes Gordini y otro flaquito de ojos amarillos Cuchiflito, los verdaderos reyes de la casa. 
+                Todo empezó en mi casa, en Rivadavia. Reino Animal nació del amor incondicional por mis dos gatos, Gordini (el gordito de ojos verdes) y Cuchiflito (el flaquito de ojos amarillos), y de mi experiencia con mis perritos. 
                 <br><br>
-                Note que la alimentación tradicional no les daba la vitalidad que merecían y hasta tuvieron problemas de salud relacionados con la alimentación, así que decidi crear una alternativa real: comida natural, balanceada, cocida y congelarla para preservar sus nutrientes y ahorrar tiempo. Empece en mi cocina, con recetas formuladas junto a profesionales, y hoy tengo un objetivo claro: que cada mascota en San Juan coma como un emperador, con ingredientes frescos, sin conservantes artificiales y con la comodidad de recibirlo en casa.
+                Con los años, me di cuenta de que la alimentación tradicional no les daba la vitalidad que merecían; incluso tuvieron problemas de salud que me hicieron abrir los ojos. Además, por experiencia propia, sé lo delicados que son los perritos de raza chica (siempre tuvimos caniches en la familia, que necesitan cuidados especiales en su piel y digestión), y también sé que los perros más grandes necesitan una excelente nutrición para mantener un buen estilo de vida y una salud de hierro en la vejez. 
+                <br><br>
+                Por eso decidí crear una alternativa real: comida natural, balanceada, cocida y congelada para preservar sus nutrientes. Empecé en mi cocina, con recetas formuladas junto a profesionales, y hoy tengo un objetivo claro: que cada mascota en San Juan coma como un rey, con ingredientes frescos, sin conservantes artificiales y con la comodidad de recibirlo en casa.
             </p>
         </div>
     </section>
@@ -358,7 +408,15 @@
             <h2 style="text-align: center; font-size: 2.5rem;">Nuestros Productos</h2>
             <p style="text-align: center; margin-bottom: 40px;">Viandas congeladas con proteínas de alta calidad, vegetales y suplementos naturales. Sin conservantes ni aditivos artificiales.</p>
             
-            <div class="grid-3">
+            <!-- LINEA GATOS -->
+            <div style="text-align: center; margin-bottom: 30px;">
+                <!-- ⚠️ PEGÁ ACÁ EL LINK DE TU LOGO DE MICHI IMPERIAL -->
+                <img src=https://i.postimg.cc/d3cYbYL4/Reino-Animal-Michi-Imperial-y-Alteza-Canina-webp-(1).png alt="Logo Michi Imperial" style="max-width: 250px; border-radius: 10px; border: 2px solid var(--dorado);">
+                <h3 style="color: var(--texto-blanco); margin-top: 15px; font-size: 1.8rem;">Michi Imperial</h3>
+                <p style="font-size: 1rem; color: var(--dorado);">Línea exclusiva para Gatos</p>
+            </div>
+            
+            <div class="grid-3" style="margin-bottom: 60px;">
                 <div class="producto-card">
                     <div class="icono">🍗</div>
                     <h3>Pollo & Calabaza</h3>
@@ -372,7 +430,33 @@
                 <div class="producto-card">
                     <div class="icono">👑</div>
                     <h3>Plan Imperial</h3>
-                    <p>Suscripción mensual con delivery incluido. Recibí las porciones calculadas para tu mascota cada semana.</p>
+                    <p>Suscripción mensual con delivery incluido. Recibí las porciones calculadas para tu gato cada semana.</p>
+                </div>
+            </div>
+
+            <!-- LINEA PERROS -->
+            <div style="text-align: center; margin-bottom: 30px;">
+                <!-- ⚠️ PEGÁ ACÁ EL LINK DE TU LOGO DE ALTEZA CANINA -->
+                <img src=https://i.postimg.cc/zvYrsrVx/Reino-Animal-Michi-Imperial-y-Alteza-Canina-webp-(2).png alt="Logo Alteza Canina" style="max-width: 250px; border-radius: 10px; border: 2px solid var(--dorado);">
+                <h3 style="color: var(--texto-blanco); margin-top: 15px; font-size: 1.8rem;">Alteza Canina</h3>
+                <p style="font-size: 1rem; color: var(--dorado);">Línea exclusiva para Perros</p>
+            </div>
+
+            <div class="grid-3">
+                <div class="producto-card">
+                    <div class="icono">🐶</div>
+                    <h3>Alteza Canina - Pequeños</h3>
+                    <p>Fórmulas adaptadas para razas pequeñas (como caniches). Porciones más chicas y texturas suaves para una digestión perfecta.</p>
+                </div>
+                <div class="producto-card">
+                    <div class="icono">🐕</div>
+                    <h3>Alteza Canina - Grandes</h3>
+                    <p>El aporte energético y nutricional que necesitan los perros de razas grandes para mantener su musculatura y salud en la vejez.</p>
+                </div>
+                <div class="producto-card">
+                    <div class="icono">📦</div>
+                    <h3>Plan Alteza</h3>
+                    <p>Suscripción semanal o mensual con delivery incluido para perros. Comodidad y salud en la puerta de tu casa.</p>
                 </div>
             </div>
         </div>
@@ -382,14 +466,13 @@
     <section id="comentarios" class="fondo-oscuro-2">
         <div class="container">
             <h2 style="text-align: center; font-size: 2.5rem;">Opiniones de la Comunidad</h2>
-            <p style="text-align: center; margin-bottom: 40px;">Lo que dicen los dueños que ya confían en la nutrición imperial.</p>
+            <p style="text-align: center; margin-bottom: 40px;">Lo que dicen los dueños que ya confían en la nutrición de Reino Animal.</p>
             
             <div class="grid-3">
                 <!-- Testimonio 1 -->
                 <div class="testimonio-card">
                     <p class="testimonio-texto">"Desde que Zeus come Michi Imperial, su pelaje está más brillante y tiene mucha más energía. Se nota que es comida real."</p>
                     <div class="testimonio-autor">
-                        <!-- Reemplazar el link por la foto del cliente o de la mascota -->
                         <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3ICjD4qdw0EyRB2OAqZ9r3wsna3De-dvWEzSsOJcXCdHJgIuojowMpOA_&s=10" alt="Cliente">
                         <div>
                             <p class="autor-nombre">María Laura</p>
@@ -397,7 +480,6 @@
                         </div>
                     </div>
                 </div>
-
                 <!-- Testimonio 2 -->
                 <div class="testimonio-card">
                     <p class="testimonio-texto">"Mi gata tenía problemas digestivos y con estas viandas mejoró muchísimo. El delivery es súper puntual y la cadena de frío impecable."</p>
@@ -409,7 +491,6 @@
                         </div>
                     </div>
                 </div>
-
                 <!-- Testimonio 3 -->
                 <div class="testimonio-card">
                     <p class="testimonio-texto">"Me encanta saber exactamente qué ingredientes lleva la comida de mi Niño. El plan mensual me soluciona la vida."</p>
@@ -422,21 +503,36 @@
                     </div>
                 </div>
             </div>
+
+            <!-- FORMULARIO DE COMENTARIOS (VISUAL) -->
+            <div class="caja-comentarios">
+                <h3>Dejanos tu opinión</h3>
+                <p style="text-align: center; font-size: 0.9rem; margin-bottom: 20px;">Contanos cómo le fue a tu mascota con nuestra comida.</p>
+                <form action="#" method="POST" onsubmit="alert('¡Gracias por tu comentario! Por ahora, para que podamos leerlo, envianoslo por WhatsApp.'); return false;">
+                    <input type="text" placeholder="Tu Nombre" required>
+                    <input type="text" placeholder="Nombre de tu mascota (Ej: Zeus)" required>
+                    <textarea rows="4" placeholder="Escribí tu comentario acá..." required></textarea>
+                    <label style="display: block; margin-bottom: 15px; font-size: 0.9rem; color: var(--texto-gris);">Subir foto (Opcional):</label>
+                    <input type="file" accept="image/*">
+                    <button type="submit">Publicar Comentario</button>
+                </form>
+            </div>
         </div>
     </section>
+
     <!-- SECCIÓN TÉCNICA: NUTRICIÓN Y RECETAS -->
-    <section id="nutricion" class="fondo-oscuro-2">
+    <section id="nutricion">
         <div class="container">
             <h2 style="text-align: center; font-size: 2.5rem;">Ciencia y Nutrición</h2>
             <p style="text-align: center; max-width: 800px; margin: 0 auto 40px auto;">
-                En Michi Imperial creemos que una alimentación natural debe ser formulada con bases técnicas. Una dieta equilibrada para un gato promedio no es solo carne; requiere un balance exacto de proteínas, grasas, vitaminas y minerales para prevenir enfermedades renales y urinarias.
+                Cuando empecé a investigar para mis propios gatos y perros, me di cuenta de que una alimentación natural debe estar formulada con bases técnicas. No se trata solo de darles carne; requiere un balance exacto de proteínas, grasas, vitaminas y minerales. En los perros, una buena nutrición desde cachorros es clave para un buen estilo de vida y una salud de hierro en la vejez. En los más chiquitos, como los caniches, ayuda a prevenir problemas de piel y digestivos. Y en los gatos, es vital para prevenir enfermedades renales y urinarias.
             </p>
 
             <!-- EXPLICACIÓN DE NUTRIENTES -->
             <div class="grid-3" style="margin-bottom: 50px;">
                 <div class="card">
                     <h3>Proteínas (Alta Calidad)</h3>
-                    <p>Es el nutriente principal. Los gatos son carnívoros estrictos. Las proteínas de origen animal aportan los aminoácidos esenciales (como la taurina) necesarios para la salud del corazón y la vista.</p>
+                    <p>Es el nutriente principal. Los perros y gatos necesitan proteínas de origen animal para mantener sus músculos y obtener aminoácidos esenciales (como la taurina en los gatos) para un corazón y vista sanos.</p>
                 </div>
                 <div class="card">
                     <h3>Grasas y Ácidos Grasos</h3>
@@ -444,17 +540,8 @@
                 </div>
                 <div class="card">
                     <h3>Vitaminas y Minerales</h3>
-                    <p>El calcio y el fósforo deben estar en proporciones exactas para la salud ósea. La fibra de los vegetales ayuda al tránsito digestivo y previene la formación de bolas de pelo.</p>
+                    <p>El calcio y el fósforo deben estar en proporciones exactas para la salud ósea de perros y gatos. La fibra de los vegetales ayuda al tránsito digestivo y previene malestares.</p>
                 </div>
-            </div>
-
-            <!-- PIRÁMIDE NUTRICIONAL VISUAL (Hecha con CSS) -->
-            <h3 style="text-align: center; margin-bottom: 20px;">Pirámide Nutricional Felina</h3>
-            <div style="display: flex; flex-direction: column; align-items: center; margin-bottom: 50px; gap: 5px; font-weight: 600; text-align: center; color: var(--negro-fondo);">
-                <div style="width: 30%; background-color: #d4af37; padding: 10px; border-radius: 4px 4px 0 0; font-size: 0.85rem;">Suplementos y Vitaminas</div>
-                <div style="width: 50%; background-color: #e5c35b; padding: 10px; font-size: 0.85rem;">Vísceras (Hígado, corazón)</div>
-                <div style="width: 70%; background-color: #b5952f; padding: 10px; font-size: 0.85rem;">Vegetales y Fibra</div>
-                <div style="width: 90%; background-color: #145224; color: white; padding: 12px; border-radius: 0 0 4px 4px; font-size: 0.9rem;">Proteína Animal (Carne, Pollo, Pescado)</div>
             </div>
 
             <!-- RECETAS (Acordeón) -->
@@ -462,15 +549,15 @@
             
             <div style="background-color: #1a1a1a; padding: 15px; border-left: 4px solid var(--dorado); border-radius: 4px; margin-bottom: 30px; max-width: 800px; margin-left: auto; margin-right: auto;">
                 <p style="margin: 0; font-size: 0.9rem; color: var(--texto-blanco);">
-                    <strong>⚠️ Nota técnica:</strong> Todas las recetas son formuladas con bases nutricionales con especialidad en nutrición felina antes de su comercialización
+                    <strong>⚠️ Nota técnica:</strong> Todas las recetas son formuladas con bases nutricionales con especialidad en nutrición animal antes de su comercialización.
                 </p>
             </div>
 
             <div class="acordeon">
                 
-                <!-- RECETA 1 -->
+                <!-- RECETAS GATOS -->
                 <details class="receta-item">
-                    <summary class="receta-titulo">Receta 1: Pollo + Corazón + Calabaza (Base Semanal)</summary>
+                    <summary class="receta-titulo">Receta Gato: Pollo + Corazón + Calabaza (Base Semanal)</summary>
                     <div class="receta-contenido">
                         <p><strong>Rendimiento:</strong> Para 1 gato, 1 semana = 21 raciones de 50g = 1.050g de mezcla final.</p>
                         <p><strong>Ingredientes:</strong></p>
@@ -483,13 +570,11 @@
                             <li>Taurina en polvo: ~3.5 g (Añadir frío)</li>
                         </ul>
                         <p><strong>Preparación:</strong> Cocinar pollo y corazón, enfriar completamente. Picar hasta textura de paté. Mezclar con calabaza y caldo. Cuando esté frío, añadir cáscara de huevo y taurina y mezclar muy bien. Envasar al vacío en bolsas planas de 50 g. Congelar.</p>
-                        <p><strong>Nota del Formulador:</strong> Con 750g de carne+corazón cocidos se aportan ~1.500-1.800 mg de fósforo. Para una relación Ca:P de ~1.2:1 se necesitan ~1.800-2.100 mg de calcio extra. Se sugiere 3.5g de cáscara (400 mg Ca/g) como punto de partida conservador, a ajustar por el veterinario. La taurina (3.5g en 21 raciones = ~166 mg/ración) asegura la dosis alta recomendada tras la cocción y congelado.</p>
                     </div>
                 </details>
 
-                <!-- RECETA 2 -->
                 <details class="receta-item">
-                    <summary class="receta-titulo">Receta 2: Ternera Magra + Corazón + Zanahoria</summary>
+                    <summary class="receta-titulo">Receta Gato: Ternera Magra + Corazón + Zanahoria</summary>
                     <div class="receta-contenido">
                         <p><strong>Ingredientes:</strong></p>
                         <ul style="margin-bottom: 15px; padding-left: 20px; color: var(--texto-gris);">
@@ -501,73 +586,66 @@
                             <li>Taurina: ~3.5 g</li>
                         </ul>
                         <p><strong>Preparación:</strong> Misma técnica que la Receta 1 (cocción, picado, mezcla en frío y envasado al vacío).</p>
-                        <p><strong>Nota del Formulador:</strong> La ternera magra tiene un perfil de fósforo similar al pollo, pero el veterinario debe confirmar con la tabla exacta del corte utilizado.</p>
                     </div>
                 </details>
 
-                <!-- RECETA 3 -->
+                <!-- RECETAS PERROS (EJEMPLOS) -->
                 <details class="receta-item">
-                    <summary class="receta-titulo">Receta 3: Pollo + Atún + Camote (Más Palatable)</summary>
+                    <summary class="receta-titulo">Receta Perro: Carne + Verduras (Base General)</summary>
                     <div class="receta-contenido">
                         <p><strong>Ingredientes:</strong></p>
                         <ul style="margin-bottom: 15px; padding-left: 20px; color: var(--texto-gris);">
-                            <li>Muslo de pollo deshuesado: 500 g</li>
-                            <li>Atún al agua escurrido: 100 g</li>
-                            <li>Corazón de pollo: 150 g</li>
-                            <li>Camote cocido: 100 g</li>
-                            <li>Caldo: ~150 ml</li>
-                            <li>Cáscara de huevo: ~4.5 g (El atún aporta más fósforo, necesita más calcio)</li>
-                            <li>Taurina: ~3.5 g</li>
+                            <li>Carne molida de res magra: 500 g</li>
+                            <li>Zanahoria, calabaza y arvejas (cocidas): 200 g</li>
+                            <li>Arroz integral cocido: 100 g</li>
+                            <li>Aceite de girasol o salmón: 1 cucharada</li>
+                            <li>Suplemento vitamínico canino: Según peso</li>
                         </ul>
-                        <p><strong>Preparación:</strong> Misma técnica que la Receta 1 (cocción, picado, mezcla en frío y envasado al vacío).</p>
-                        <p><strong>Nota del Formulador:</strong> El atún eleva el fósforo. Por eso esta receta lleva menos atún, más pollo y un ajuste al alza de la cáscara de huevo para mantener la relación Ca:P.</p>
+                        <p><strong>Preparación:</strong> Cocinar la carne y las verduras. Mezclar todo en frío y procesar ligeramente (para perros pequeños) o dejar en trozos (para grandes). Envasar al vacío y congelar.</p>
+                    </div>
+                </details>
+
+                <details class="receta-item">
+                    <summary class="receta-titulo">Receta Perro: Pollo + Camote (Para Razas Pequeñas)</summary>
+                    <div class="receta-contenido">
+                        <p><strong>Ingredientes:</strong></p>
+                        <ul style="margin-bottom: 15px; padding-left: 20px; color: var(--texto-gris);">
+                            <li>Pechuga de pollo picada: 400 g</li>
+                            <li>Camote (batata) cocido y hecho puré: 200 g</li>
+                            <li>Huevo duro picado: 1 unidad</li>
+                            <li>Aceite de coco: 1 cucharadita</li>
+                        </ul>
+                        <p><strong>Preparación:</strong> Cocinar el pollo y el camote. Mezclar todo hasta obtener una textura suave, ideal para caniches y razas pequeñas.</p>
                     </div>
                 </details>
 
             </div>
 
-            <!-- CALENDARIO SEMANAL -->
-            <div style="max-width: 800px; margin: 30px auto 0 auto; background-color: #161616; padding: 20px; border-radius: 10px; border: 1px solid #333;">
-                <h4 style="color: var(--dorado); margin-top: 0; text-align: center;">Distribución Semanal Sugerida</h4>
-                <p style="text-align: center; font-size: 0.95rem; margin-bottom: 10px;">Para asegurar la variedad de nutrientes y palatabilidad:</p>
-                <ul style="color: var(--texto-gris); font-size: 0.95rem; list-style-type: none; padding: 0; text-align: center;">
-                    <li><strong style="color: var(--texto-blanco);">Lunes, Miércoles y Viernes:</strong> Receta 1</li>
-                    <li><strong style="color: var(--texto-blanco);">Martes y Jueves:</strong> Receta 2</li>
-                    <li><strong style="color: var(--texto-blanco);">Sábado y Domingo:</strong> Receta 3</li>
-                </ul>
-                <p style="text-align: center; font-size: 0.85rem; font-style: italic; margin-top: 15px; color: #888;">
-                    *Esta rotación permite que el gato consuma ~9 raciones de la receta 1, ~6 de la 2 y ~6 de la 3, evitando déficits puntuales de un solo nutriente.
-                </p>
-            </div>
-
-            </div>
         </div>
     </section>
+
     <!-- PRESENTACIÓN DEL PROYECTO Y HOJA DE RUTA -->
-    <section id="proyecto">
+    <section id="proyecto" class="fondo-oscuro-2">
         <div class="container">
             <h2 style="text-align: center; font-size: 2.5rem; margin-bottom: 40px;">Proyección del Proyecto</h2>
             
             <div class="proyecto-grid">
-                <!-- Texto y Hoja de Ruta -->
                 <div class="proyecto-texto">
                     <h3>Nuestra Hoja de Ruta</h3>
-                    <p>Nuestro objetivo es consolidar Michi Imperial como la marca de referencia en alimentación natural en Rivadavia, garantizando la cadena de frío y el abastecimiento local.</p>
+                    <p>Mi objetivo con Reino Animal es consolidar la marca como el referente de alimentación natural en Rivadavia, garantizando la cadena de frío y el abastecimiento local para perros y gatos.</p>
                     
                     <ul class="hoja-ruta">
-                        <li><strong>Etapa 1 (Meses 1-5):</strong> Captación inicial de 20 clientes fijos vía redes sociales y recomendación. Validación de recetas.</li>
-                        <li><strong>Etapa 2 (Meses 5-10):</strong> Alcanzar 50 suscriptores y activar 2 puntos de consignación (veterinarias/pet shops).</li>
-                        <li><strong>Etapa 3 (Meses 10-15):</strong> Escalar a 100 clientes, sumar 4 puntos de venta y lograr una producción estable de 300 kg/mes.</li>
-                        <li><strong>Futuro:</strong> Incorporación de línea BARF (cruda) y distribución a departamentos aledaños de San Juan.</li>
+                        <li><strong>Etapa 1 (Arranque):</strong> Lanzamiento de las líneas Michi Imperial y Alteza Canina. Captación de los primeros 20 clientes fijos vía redes sociales. Compra de maquinaria inicial.</li>
+                        <li><strong>Etapa 2 (Crecimiento):</strong> Alcanzar los 50 suscriptores. Activar 2 puntos de consignación (veterinarias/pet shops) con freezers prestados o compartidos.</li>
+                        <li><strong>Etapa 3 (Consolidación):</strong> Escalar a 100 clientes, sumar 4 puntos de venta y lograr una producción estable de 300 kg/mes.</li>
+                        <li><strong>Futuro:</strong> Alquiler de un local físico exclusivo, incorporación de línea BARF (cruda) y distribución a departamentos aledaños de San Juan.</li>
                     </ul>
                 </div>
 
-                                <!-- Imágenes de muestra -->
                 <div class="proyecto-imagenes">
                     <img src="https://i.postimg.cc/0QfDtf0C/7777777.png" alt="Local / Cocina equipada" style="width: 100%; max-height: 200px; object-fit: cover; border-radius: 8px; border: 2px solid #333;">
                     
                     <img src="https://i.postimg.cc/K86P44YG/michi-imperial-packaging-mejorada.png" alt="Producto envasado" style="width: 100%; max-height: 200px; object-fit: cover; border-radius: 8px; border: 2px solid #333;">
-                </div>
                 </div>
             </div>
         </div>
@@ -576,10 +654,10 @@
     <!-- FOOTER -->
     <footer>
         <div class="container">
-            <p class="footer-destacado">Michi Imperial - Nutrición Natural para Mascotas</p>
+            <p class="footer-destacado">Reino Animal - Nutrición Natural para Mascotas</p>
             <p>Rivadavia, San Juan, Argentina</p>
-            <p>📱 WhatsApp: +54 9 264 627-6106 | 📸 Instagram: @michiimperial</p>
-            <p style="font-size: 0.8rem; margin-top: 20px; opacity: 0.5;">&copy; 2026 Michi Imperial. Todos los derechos reservados.</p>
+            <p>📱 WhatsApp: +54 9 264 627-6106 | 📸 Instagram: @reinoanimal.sj</p>
+            <p style="font-size: 0.8rem; margin-top: 20px; opacity: 0.5;">&copy; 2026 Reino Animal. Todos los derechos reservados.</p>
         </div>
     </footer>
 
